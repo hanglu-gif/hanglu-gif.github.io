@@ -6,11 +6,9 @@ excerpt: "Senior Product Engineer at Broadcom working at the intersection of opt
 author_profile: true
 ---
 
-I am a Senior Product Engineer at Broadcom in Singapore. I work on bringing optoelectronic hardware from research and prototyping into high-volume production. I support new product introduction and production ramp-up, qualify hardware for manufacturing, and use production test data to investigate failures and improve yield.
+I am a Senior Product Engineer at Broadcom in Singapore. I work on bringing optoelectronic hardware from research and prototyping into high-volume production. 
 
-I earned my PhD in Electrical and Computer Engineering from KAUST in June 2026. At the [KAUST Photonics Lab](https://www.kaustphotonics.org/), I worked with Prof. Boon S. Ooi on semiconductor lasers, micro-LEDs, photodetectors, and photonic integrated circuits. I took devices from simulation and cleanroom fabrication through optical and RF characterization, then evaluated them in communication, beam-steering, and imaging systems. That experience helps me connect what I see in production data to how a device was designed, built, and tested.
-
-Explore my [engineering projects]({{ '/portfolio/' | relative_url }}), [publications]({{ '/publications/' | relative_url }}), or [CV]({{ '/cv/' | relative_url }}). I also keep a [Life page]({{ '/life/' | relative_url }}) for interests outside engineering, including photography, piano, and wine.
+I earned my PhD in Electrical and Computer Engineering from King Abdullah University of Science and Technology (KAUST) in June 2026. At the KAUST Photonics Lab, I worked with Prof. Boon S. Ooi on semiconductor lasers, micro-LEDs, photodetectors, and photonic integrated circuits. 
 
 ---
 
