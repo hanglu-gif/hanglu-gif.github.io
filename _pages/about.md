@@ -76,9 +76,9 @@ My work as first or co-first author has appeared in journals including *Nature E
 
 ## 🔭 Research Interests
 - 💡 Optoelectronics, especially vertical-cavity surface-emitting lasers (VCSELs), micro-LEDs, and photodetectors
+- ⚡ High-speed optical interconnects and electro-optical communication systems  
+- 🔐 Optical entropy sources, random number generation, and photonic PUFs
 - 🧠 Photonic integrated circuits (PICs)
-- ⚡ High-speed optical and electro-optical communication systems  
-- 🔐 Optical entropy sources, random number generation, and photonic PUFs 
 - 🥽 AR display architectures
 
 ---
