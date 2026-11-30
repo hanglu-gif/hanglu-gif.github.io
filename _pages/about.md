@@ -40,10 +40,10 @@ Redmond, Washington
 ---
 
 ## ✨ Research Highlights
-- Designed and prototyped chaotic-cavity VCSELs for high-speed communication, high-efficiency and low-speckle illumination, and security applications.  
-- Performed III–V device simulation using COMSOL, Lumerical, Tidy3D, RSoft, and Silvaco.  
+- Designed and prototyped chaotic-cavity VCSELs for high-speed communication, high-efficiency and low-speckle illumination, and security applications.   
 - Fabricated optoelectronic devices through full nanofabrication process flows and characterized IV/LIV behavior, modulation response, optical and RF spectra, spatial coherence, near- and far-field patterns, and thermal performance.  
 - Built fiber-based and free-space GHz-class optical communication links, validating bandwidth, eye diagrams, and data rates.
+- Performed III–V device simulation using Lumerical, COMSOL, Tidy3D, RSoft, and Silvaco. 
 - Applied machine learning techniques for optical signal classification, device identification, and robustness evaluation.  
 
 ---
