@@ -1,0 +1,29 @@
+{% comment %}
+  Beyond Photonics 文章列表：按栏目分组，只列 include.lang 这种语言的文章。
+  用法：{% include bp-article-list.html lang="en" %}
+{% endcomment %}
+{% include base_path %}
+{% assign bp_lang = include.lang %}
+{% assign ui = site.data.bp_ui[bp_lang] %}
+{% assign bp_docs = site.articles | where: "lang", bp_lang | sort: "date" | reverse %}
+
+{% if bp_docs.size == 0 %}
+  <p>{{ ui.empty }}</p>
+{% else %}
+  <p class="bp-columns">
+  {% for col in site.data.bp_columns %}
+    {% assign in_col = bp_docs | where: "column", col.slug %}
+    {% if in_col.size > 0 %}<a href="#{{ col.slug }}">{{ col[bp_lang] }}</a>{% unless forloop.last %} · {% endunless %}{% endif %}
+  {% endfor %}
+  </p>
+
+  {% for col in site.data.bp_columns %}
+    {% assign in_col = bp_docs | where: "column", col.slug %}
+    {% if in_col.size > 0 %}
+      <h2 id="{{ col.slug }}">{{ col[bp_lang] }}</h2><hr />
+      {% for post in in_col %}
+        {% include archive-single.html %}
+      {% endfor %}
+    {% endif %}
+  {% endfor %}
+{% endif %}

@@ -25,6 +25,9 @@ main:
 
   - title: "Publications"
     url: /publications/
+
+  - title: "Beyond Photonics"
+    url: /beyond-photonics/
     
   # - title: "CV"
   #   url: /cv-json/
