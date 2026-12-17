@@ -1,0 +1,25 @@
+# Beyond Photonics 栏目（顺序即专栏首页的显示顺序）
+- slug: technology-deep-dive
+  en: Technology Deep Dive
+  zh: 技术深度解析
+- slug: industry-intelligence
+  en: Industry Intelligence
+  zh: 产业洞察
+- slug: engineering-perspectives
+  en: Engineering Perspectives
+  zh: 工程与产业化
+- slug: ai-for-engineering
+  en: AI for Engineering
+  zh: AI 与工程创新
+- slug: innovation-lab
+  en: Innovation Lab
+  zh: 创新与创业
+- slug: thinking-engineer
+  en: The Thinking Engineer
+  zh: 工程师的思考方式
+- slug: nature-of-value
+  en: The Nature of Value
+  zh: 价值、商业与人的选择
+- slug: story-of-technology
+  en: The Story of Technology
+  zh: 技术演进与科学史

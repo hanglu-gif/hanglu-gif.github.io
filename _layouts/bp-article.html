@@ -1,0 +1,36 @@
+---
+layout: single
+---
+{% comment %}
+  Beyond Photonics 专栏文章布局。
+  - 按 page.lang 输出语言切换链接和文末个人观点声明（文字在 _data/bp_ui.yml）。
+  - 个人观点声明对每篇专栏文章都输出，没有关闭开关。
+  - 涉及光模块 / CPO / AI 产业链时，在 front matter 写 investment_disclaimer: true。
+{% endcomment %}
+{% include base_path %}
+{% assign bp_lang = page.lang | default: "en" %}
+{% assign ui = site.data.bp_ui[bp_lang] %}
+{% if bp_lang == "zh" %}{% assign other_lang = "en" %}{% else %}{% assign other_lang = "zh" %}{% endif %}
+{% assign translation = nil %}
+{% if page.translationOf %}
+  {% for doc in site.articles %}
+    {% if doc.lang == other_lang and doc.translationOf == page.translationOf %}
+      {% assign translation = doc %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<div class="bp-article" lang="{{ ui.html_lang }}">
+  {% if translation %}
+  <p class="bp-article__translation"><a href="{{ base_path }}{{ translation.url }}" hreflang="{{ site.data.bp_ui[other_lang].html_lang }}">{{ ui.read_other }} →</a></p>
+  {% endif %}
+
+  {{ content }}
+
+  <hr />
+  <p class="bp-article__disclaimer"><em>{{ ui.disclaimer }}</em></p>
+  {% if page.investment_disclaimer %}
+  <p class="bp-article__disclaimer"><em>{{ ui.investment_disclaimer }}</em></p>
+  {% endif %}
+  <p><a href="{{ base_path }}{{ ui.home }}">{{ ui.back }}</a></p>
+</div>
